@@ -1,6 +1,6 @@
 cask "chiibar" do
   version "0.6.17"
-  sha256 "7afd3fdb599b4206079ee2627dd78d842a8605ba08ed7e4571e45f06468217d7"
+  sha256 "ed14173fa8ff2a7eda2b8e9d4d1bb3e6a5f5b8af16cbc745ef8ff6787c0ca051"
 
   url "https://github.com/kitesik/ChiiBar-releases/releases/download/v#{version}/ChiiBar-macOS.zip"
   name "ChiiBar"
